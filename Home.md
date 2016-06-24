@@ -9,7 +9,7 @@ Step 1 You will need. All can rely on alternative
 
 - durable tape
 
-- Nail or sharp object
+- Nail or sharp ![first few picutre of bob 2](https://i.imgsafe.org/d96a1db4bb.jpg)
 
 - Lighter
 
