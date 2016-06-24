@@ -9,7 +9,7 @@ Step 1 You will need. All can rely on alternative
 
 - durable tape
 
-- Nail or sharp ![first few picutre of bob 2](https://i.imgsafe.org/d96a1db4bb.jpg)
+- Nail or sharp 
 
 - Lighter
 
@@ -59,3 +59,5 @@ Heat a small sharp object, such as a knife or nail. Make a small hole, 2-3 inche
 Step 6
 
 Remove the side pipe and tape any opeining spray the can and design as you see fit. In our case we designed our first minion called Bob
+
+![first few picutre of bob 2](https://i.imgsafe.org/d969e348c2.jpg)
